@@ -1,0 +1,19 @@
+# smart-crop-order-images-smart-crop-ecommerce-python-a
+
+> A typed Python order workflow for smart-cropped product image variants.
+
+## What this repository proves
+
+User outcome: Shows a typed checkout-to-receipt workflow with image variants and customer updates.
+Use case: ecommerce image fulfillment
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: storage.bucket.create, image.smart_crop, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_smart_crop.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
